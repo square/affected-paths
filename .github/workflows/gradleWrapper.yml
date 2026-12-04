@@ -14,5 +14,5 @@ jobs:
       contents: read
 
     steps:
-      - uses: actions/checkout@v3
-      - uses: gradle/wrapper-validation-action@v1
+      - uses: actions/checkout@v3.7.0
+      - uses: gradle/wrapper-validation-action@v1.1.0
