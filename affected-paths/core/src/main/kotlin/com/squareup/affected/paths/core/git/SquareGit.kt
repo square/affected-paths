@@ -107,7 +107,7 @@ internal class SquareGitImpl(
         return@map it.value
       }
       .filterNot {
-        // Ignore relational branches (ex HEAD~1)
+        // Ignore relational branches (e.g. HEAD~1)
         it.contains("~") || it.contains("^")
       }
       .toSet()
