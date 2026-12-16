@@ -35,7 +35,7 @@ public fun ConfigurationContainer.extractDependencies(
   }
 }
 
-// Converts the given Gradle Dependency into a SquareDependency use to construct the model project
+// Converts the given Gradle Dependency into a SquareDependency used to construct the model project
 public fun Dependency.extractSquareDependency(project: Project): SquareDependency {
   return when (this) {
     // Used by maven dependencies.
